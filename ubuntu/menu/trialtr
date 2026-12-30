@@ -75,9 +75,9 @@ trojanlink="trojan://${uuid}@${domain}:443?path=%2Ftrojan-ws&security=tls&host=$
 
 cat >/var/www/html/trojan-$user.txt <<-END
 ◇━━━━━━━━━━━━━━━━━◇
-  VPN Script by stanlley-locke
+  VPN Script by Armx1337
 ◇━━━━━━━━━━━━━━━━━◇
- https://github.com/stanlley-locke 
+ https://github.com/Err0r32k 
 ◇━━━━━━━━━━━━━━━━━◇
 # Format Trojan GO/WS
 

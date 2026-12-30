@@ -16,7 +16,7 @@ except (IndexError, ValueError):
 PASS = ""
 BUFLEN = 8196 * 8
 TIMEOUT = 60
-MSG = "POWERED BY stanlley-locke"
+MSG = "POWERED BY Armx1337"
 COR = '<font color="#30e528">'
 FTAG = "</font>"
 DEFAULT_HOST = "127.0.0.1:22"

@@ -11,8 +11,8 @@ TELEGRAM_BOT_TOKEN=""
 TELEGRAM_CHAT_ID=""
 
 VPN_SCRIPT_NAME="VPN Script"
-VPN_AUTHOR="stanlley-locke"
-SUPPORT_TELEGRAM="@stanlley-locke"
+VPN_AUTHOR="Armx1337"
+SUPPORT_TELEGRAM="Armx1337"
 
 # ── Cloudflare ──────────────────────────────────────────────
 CF_EMAIL=""

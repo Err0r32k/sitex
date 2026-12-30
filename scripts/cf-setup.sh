@@ -13,7 +13,7 @@ DOMAIN="${CF_DOMAIN:-$(cat /etc/xray/domain 2>/dev/null)}"
 
 clear
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
-echo " Cloudflare Setup — stanlley-locke/vpn_script"
+echo " Cloudflare Setup — Err0r32k/sitex"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 echo ""
 echo "Public IP: ${MYIP}"

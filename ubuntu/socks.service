@@ -1,6 +1,6 @@
 [Unit]
 Description=Python Proxy ShadowTunneling
-Documentation=stanlley-locke/vpn_script
+Documentation=Err0r32k/sitex
 After=network.target nss-lookup.target
 
 [Service]

@@ -57,7 +57,7 @@ res1() {
 netfilter-persistent 2>/dev/null || true
 clear
 echo -e "\033[1;36m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\033[0m"
-echo -e " \e[1;97;101m     VPN Script Update — stanlley-locke          \e[0m"
+echo -e " \e[1;97;101m     VPN Script Update — Armx1337          \e[0m"
 echo -e "\033[1;36m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\033[0m"
 echo ""
 fun_bar res1

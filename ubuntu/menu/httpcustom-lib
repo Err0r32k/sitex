@@ -8,7 +8,7 @@ domain=$(cat /etc/xray/domain 2>/dev/null || echo "unknown")
 
 clear
 echo -e "${Y}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "   HTTP Custom Library — stanlley-locke"
+echo -e "   HTTP Custom Library — Armx1337"
 echo -e "   Domain: ${domain}"
 echo -e "${Y}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo ""

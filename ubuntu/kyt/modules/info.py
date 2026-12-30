@@ -79,7 +79,7 @@ async def info_vps(event):
 **🔌 LISTENING PORTS**
 `{ports}`
 **━━━━━━━━━━━━━━━━━━━━━━━**
-🤖 **@stanlley-locke**"""
+🤖 **Armx1337**"""
 
     await event.respond(msg, buttons=[[Button.inline("‹ Main Menu ›", b"menu")]])
 
@@ -119,6 +119,6 @@ async def port_info(event):
 **» SlowDNS        :** `5300 UDP`
 **» Subscription   :** `443 /sub/<token>`
 **━━━━━━━━━━━━━━━━━━━━━━━**
-🤖 **@stanlley-locke**"""
+🤖 **Armx1337**"""
 
     await event.respond(msg, buttons=[[Button.inline("‹ Main Menu ›", b"menu")]])

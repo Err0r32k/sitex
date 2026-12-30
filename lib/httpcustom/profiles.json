@@ -23,7 +23,7 @@
           "base_tunnel": 0,
           "isv5": true
         },
-        "descriptionv5": "VPN Script — CF-RAY SSH by stanlley-locke",
+        "descriptionv5": "VPN Script — CF-RAY SSH by Armx1337",
         "protextras": {
           "anti_sniff": true,
           "mobile_data": true,
@@ -57,7 +57,7 @@
           "base_tunnel": 0,
           "isv5": true
         },
-        "descriptionv5": "VPN Script — Split CDN SSH by stanlley-locke",
+        "descriptionv5": "VPN Script — Split CDN SSH by Armx1337",
         "protextras": {
           "anti_sniff": true,
           "mobile_data": true,
@@ -89,7 +89,7 @@
           "base_tunnel": 0,
           "isv5": true
         },
-        "descriptionv5": "VPN Script — YouTube CONNECT by stanlley-locke",
+        "descriptionv5": "VPN Script — YouTube CONNECT by Armx1337",
         "protextras": {
           "anti_sniff": true,
           "mobile_data": true,
@@ -121,7 +121,7 @@
           "base_tunnel": 0,
           "isv5": true
         },
-        "descriptionv5": "VPN Script — Safaricom zero-rated by stanlley-locke",
+        "descriptionv5": "VPN Script — Safaricom zero-rated by Armx1337",
         "protextras": {
           "anti_sniff": true,
           "mobile_data": true,
@@ -154,7 +154,7 @@
           "base_tunnel": 0,
           "isv5": true
         },
-        "descriptionv5": "VPN Script — Production SSH WS by stanlley-locke",
+        "descriptionv5": "VPN Script — Production SSH WS by Armx1337",
         "protextras": {
           "anti_sniff": true,
           "mobile_data": false,
@@ -186,7 +186,7 @@
           "base_tunnel": 0,
           "isv5": true
         },
-        "descriptionv5": "VPN Script — Airtel/CF chain by stanlley-locke",
+        "descriptionv5": "VPN Script — Airtel/CF chain by Armx1337",
         "protextras": {
           "anti_sniff": true,
           "mobile_data": true,
@@ -218,7 +218,7 @@
           "base_tunnel": 0,
           "isv5": true
         },
-        "descriptionv5": "VPN Script — M-Pesa zero-rated by stanlley-locke",
+        "descriptionv5": "VPN Script — M-Pesa zero-rated by Armx1337",
         "protextras": { "anti_sniff": true, "mobile_data": true, "block_root": false, "password": false, "expiry": false }
       }
     },
@@ -236,7 +236,7 @@
           "custom_resolver": "1.1.1.1", "use_realm_host": false, "preserve_sni": false,
           "use_tcp_payload": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Airtel Nigeria — stanlley-locke"
+        "descriptionv5": "Airtel Nigeria — Armx1337"
       }
     },
     {
@@ -252,7 +252,7 @@
           "custom_host": "www.airtel.co.ug:80", "custom_sni": "www.airtel.co.ug",
           "custom_resolver": "1.1.1.1", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Airtel Uganda — stanlley-locke"
+        "descriptionv5": "Airtel Uganda — Armx1337"
       }
     },
     {
@@ -268,7 +268,7 @@
           "custom_host": "@proxy_host:@proxy_port", "custom_sni": "www.airtel.co.tz",
           "custom_resolver": "8.8.8.8", "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Airtel Tanzania CONNECT — stanlley-locke"
+        "descriptionv5": "Airtel Tanzania CONNECT — Armx1337"
       }
     },
     {
@@ -284,7 +284,7 @@
           "custom_host": "apps.mtn.com.gh:8080", "custom_sni": "104.18.8.127",
           "use_realm_host": true, "realm_host": "mtn.com.gh", "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "MTN Ghana split — stanlley-locke"
+        "descriptionv5": "MTN Ghana split — Armx1337"
       }
     },
     {
@@ -300,7 +300,7 @@
           "custom_host": "www.mtn.co.za:80", "custom_sni": "www.mtn.co.za",
           "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "MTN South Africa — stanlley-locke"
+        "descriptionv5": "MTN South Africa — Armx1337"
       }
     },
     {
@@ -316,7 +316,7 @@
           "custom_host": "smartapp.mtnnigeria.net:8080", "custom_sni": "momodeveloper.mtn.com",
           "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "MTN MoMo API — stanlley-locke"
+        "descriptionv5": "MTN MoMo API — Armx1337"
       }
     },
     {
@@ -332,7 +332,7 @@
           "custom_host": "www.vodacom.co.za:80", "custom_sni": "www.vodacom.co.za",
           "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Vodacom South Africa — stanlley-locke"
+        "descriptionv5": "Vodacom South Africa — Armx1337"
       }
     },
     {
@@ -348,7 +348,7 @@
           "custom_host": "www.vodacom.co.tz:80", "custom_sni": "104.18.8.127",
           "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Vodacom Tanzania CF-RAY — stanlley-locke"
+        "descriptionv5": "Vodacom Tanzania CF-RAY — Armx1337"
       }
     },
     {
@@ -364,7 +364,7 @@
           "custom_host": "smartapp.mtnnigeria.net:8080", "custom_sni": "smartapp.mtnnigeria.net",
           "custom_resolver": "1.1.1.1", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "MTN Nigeria SmartApp — stanlley-locke"
+        "descriptionv5": "MTN Nigeria SmartApp — Armx1337"
       }
     },
     {
@@ -380,7 +380,7 @@
           "custom_host": "smartapp.mtnnigeria.net:8080", "custom_sni": "104.18.8.127",
           "custom_resolver": "1.1.1.1", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "MTN Nigeria CF-RAY — stanlley-locke"
+        "descriptionv5": "MTN Nigeria CF-RAY — Armx1337"
       }
     },
     {
@@ -396,7 +396,7 @@
           "custom_host": "10.28.1.229:8080", "custom_sni": "www.telkom.co.ke",
           "custom_resolver": "1.1.1.1", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Telkom Kenya CF-RAY — stanlley-locke"
+        "descriptionv5": "Telkom Kenya CF-RAY — Armx1337"
       }
     },
     {
@@ -412,7 +412,7 @@
           "custom_host": "10.128.0.1:8080", "custom_sni": "www.gloworld.com",
           "custom_resolver": "8.8.8.8", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Glo Nigeria — stanlley-locke"
+        "descriptionv5": "Glo Nigeria — Armx1337"
       }
     },
     {
@@ -428,7 +428,7 @@
           "custom_host": "10.10.10.10:8080", "custom_sni": "www.ethiotelecom.et",
           "custom_resolver": "8.8.8.8", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Ethio Telecom CONNECT — stanlley-locke"
+        "descriptionv5": "Ethio Telecom CONNECT — Armx1337"
       }
     },
     {
@@ -444,7 +444,7 @@
           "custom_host": "10.20.0.1:8080", "custom_sni": "www.zamtel.co.zm",
           "custom_resolver": "1.1.1.1", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Zamtel Zambia — stanlley-locke"
+        "descriptionv5": "Zamtel Zambia — Armx1337"
       }
     },
     {
@@ -460,7 +460,7 @@
           "custom_host": "10.20.0.1:8080", "custom_sni": "www.econet.co.zw",
           "custom_resolver": "8.8.8.8", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Econet Zimbabwe — stanlley-locke"
+        "descriptionv5": "Econet Zimbabwe — Armx1337"
       }
     },
     {
@@ -476,7 +476,7 @@
           "custom_host": "@proxy_host:@proxy_port", "custom_sni": "selfcare.safaricom.co.ke",
           "custom_resolver": "1.1.1.1", "use_realm_host": false, "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Safaricom Selfcare zero-rated — stanlley-locke"
+        "descriptionv5": "Safaricom Selfcare zero-rated — Armx1337"
       }
     },
     {
@@ -493,7 +493,7 @@
           "custom_resolver": "1.1.1.1", "use_realm_host": false, "preserve_sni": false,
           "base_tunnel": 0, "isv5": true
         },
-        "descriptionv5": "Cloudflare Workers fronting — stanlley-locke",
+        "descriptionv5": "Cloudflare Workers fronting — Armx1337",
         "notes": "Deploy a CF Worker proxying WebSocket to your origin. Set custom_sni to your worker subdomain."
       }
     }

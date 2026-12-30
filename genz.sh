@@ -49,8 +49,8 @@ function genz_show_banner() {
     export IP=$(wget -qO- --timeout=10 ipv4.icanhazip.com 2>/dev/null || echo "${VPS_PUBLIC_IP:-}")
     echo -e "${YELLOW}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
     echo -e "  Script : ${BLUE}VPN Script${NC} — Multi-protocol Proxy"
-    echo -e "  Author : ${GREEN}stanlley-locke${NC}"
-    echo -e "  Repo   : ${BLUE}github.com/stanlley-locke/vpn_script${NC}"
+    echo -e "  Author : ${GREEN}Armx1337${NC}"
+    echo -e "  Repo   : ${BLUE}github.com/Err0r32k/sitex${NC}"
     echo -e "${YELLOW}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
     echo ""
     echo -e "${OK} Your Architecture Is Supported ( ${green}$(uname -m)${NC} )"
@@ -73,6 +73,9 @@ function genz_prepare() {
     [[ -f /usr/local/lib/vpn_script/common.sh ]] && source /usr/local/lib/vpn_script/common.sh
     rm -f /etc/apt/sources.list.d/*vbernat* /etc/apt/sources.list.d/haproxy.list 2>/dev/null || true
     sed -i '/vbernat\/haproxy/d' /etc/apt/sources.list 2>/dev/null || true
+    # unsigned third-party repo preinstalled on some VPS images breaks apt update
+    rm -f /etc/apt/sources.list.d/*webmin* 2>/dev/null || true
+    sed -i '/download.webmin.com/d' /etc/apt/sources.list 2>/dev/null || true
     echo -e "\e[32mloading...\e[0m"
 }
 
@@ -229,7 +232,7 @@ if [[ "${LICENSE_CHECK:-0}" == "1" ]]; then
     username=$(wget -qO- --timeout=15 "$izinsc" 2>/dev/null | grep "$MYIP" | awk '{print $2}')
     expx=$(wget -qO- --timeout=15 "$izinsc" 2>/dev/null | grep "$MYIP" | awk '{print $3}')
 else
-    username="${VPN_AUTHOR:-stanlley-locke}"
+    username="${VPN_AUTHOR:-Armx1337}"
     expx="self-hosted"
 fi
 echo "$username" >/usr/bin/user
@@ -952,7 +955,7 @@ rm -rf /root/domain
 #sudo hostnamectl set-hostname $user
 secs_to_human "$(($(date +%s) - ${start}))"
 sudo hostnamectl set-hostname $username
-echo -e "${green} VPN Script installed successfully — stanlley-locke${NC}"
+echo -e "${green} VPN Script installed successfully — Armx1337${NC}"
 echo -e "${YELLOW} Root password (if generated): /root/.default-pass${NC}"
 echo -e "${YELLOW} Run 'menu' after reboot, or 'health-check' to verify services${NC}"
 echo ""

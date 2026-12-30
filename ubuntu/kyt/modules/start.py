@@ -27,7 +27,7 @@ async def start(event):
         "curl -s ipinfo.io/city", shell=True).decode().strip()
 
     msg = f"""**━━━━━━━━━━━━━━━━━━━━━━━**
-**⚡ stanlley-locke VPN Script ⚡**
+**⚡ Armx1337 VPN Script ⚡**
 **━━━━━━━━━━━━━━━━━━━━━━━**
 **» OS      :** `{os_name}`
 **» CPU     :** `{cpu} core(s)`
@@ -38,12 +38,12 @@ async def start(event):
 **» ISP     :** `{isp}`
 **» City    :** `{city}`
 **━━━━━━━━━━━━━━━━━━━━━━━**
-🤖 **@stanlley-locke**"""
+🤖 **Armx1337**"""
 
     inline = [
         [Button.inline("📋 ADMIN PANEL", b"menu")],
-        [Button.url("GitHub Repo", "https://github.com/stanlley-locke/vpn_script"),
-         Button.url("README",      "https://github.com/stanlley-locke/vpn_script#readme")],
+        [Button.url("GitHub Repo", "https://github.com/Err0r32k/sitex"),
+         Button.url("README",      "https://github.com/Err0r32k/sitex#readme")],
     ]
 
     try:

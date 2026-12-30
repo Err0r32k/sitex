@@ -15,7 +15,7 @@ async def _run_cmd_respond(event, cmd, caption=""):
     out = out.strip() or "(no output)"
     header = f"**{caption}**\n" if caption else ""
     await event.respond(
-        f"{header}```\n{out[:3800]}\n```\n🤖 **@stanlley-locke**",
+        f"{header}```\n{out[:3800]}\n```\n🤖 **Armx1337**",
         buttons=[[Button.inline("‹ Main Menu ›", b"menu")]]
     )
 

@@ -147,8 +147,8 @@ httpc_export_v5() {
                protocol: "SSH WebSocket"
              },
              meta: {
-               author: "stanlley-locke",
-               repo: "https://github.com/stanlley-locke/vpn_script",
+               author: "Armx1337",
+               repo: "https://github.com/Err0r32k/sitex",
                profile_id: $pid
              }
            }' > "$out"
@@ -180,7 +180,7 @@ httpc_export_text() {
 
     cat <<EOF
 ═══════════════════════════════════════
- HTTP Custom Export — stanlley-locke
+ HTTP Custom Export — Armx1337
  Profile: $(echo "$profile" | jq -r '.name')
  Domain : ${domain}
 ═══════════════════════════════════════

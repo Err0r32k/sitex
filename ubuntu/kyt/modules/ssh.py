@@ -39,7 +39,7 @@ def _ssh_msg(user, pw, later_str):
 **━━━━━━━━━━━━━━━━━━━━━━━**
 **» Save Link        :** `https://{DOMAIN}:81/ssh-{user}.txt`
 **» Expired Until    :** `{later_str}`
-**» 🤖 @stanlley-locke**"""
+**» 🤖 Armx1337**"""
 
 
 def _progress_steps():
@@ -181,7 +181,7 @@ async def show_ssh(event):
     except Exception as e:
         z = str(e)
     await event.respond(
-        f"**👥 SSH Users:**\n```\n{z[:3500]}\n```\n🤖 **@stanlley-locke**",
+        f"**👥 SSH Users:**\n```\n{z[:3500]}\n```\n🤖 **Armx1337**",
         buttons=[[Button.inline("⬅️ SSH Menu", b"ssh")]]
     )
 
@@ -199,7 +199,7 @@ async def login_ssh(event):
     except Exception as e:
         z = str(e)
     await event.respond(
-        f"**🔍 Active SSH Logins:**\n```\n{z[:3500]}\n```\n🤖 **@stanlley-locke**",
+        f"**🔍 Active SSH Logins:**\n```\n{z[:3500]}\n```\n🤖 **Armx1337**",
         buttons=[[Button.inline("⬅️ SSH Menu", b"ssh")]]
     )
 
@@ -236,7 +236,7 @@ async def ssh_httpcustom(event):
 • Use HTTP/1.1 not HTTP/2
 • Cloudflare proxy must be ON (orange cloud)
 **━━━━━━━━━━━━━━━━━━━━━━━**
-🤖 **@stanlley-locke**"""
+🤖 **Armx1337**"""
     inline = [
         [Button.inline("📋 Full Payload Menu", b"ssh-payload-menu"),
          Button.inline("📤 Export Profile",    b"httpc-export-menu")],
@@ -335,7 +335,7 @@ async def ssh_config_files(event):
 **Subscription URL:**
 `https://{DOMAIN}/sub/<token>`
 **━━━━━━━━━━━━━━━━━━━━━━━**
-🤖 **@stanlley-locke**"""
+🤖 **Armx1337**"""
     inline = [
         [Button.inline("📡 Get Sub URL", b"sub-url"),
          Button.inline("⬅️ SSH Menu",   b"ssh")],
@@ -359,7 +359,7 @@ async def regis(event):
     except Exception:
         ip = "unknown"
     await event.respond(
-        f"**🔌 IP Registration**\n\n**» Your VPS IP:** `{ip}`\n\nTo whitelist an IP in the license file, add it to `keygen` on GitHub.\n\n🤖 **@stanlley-locke**",
+        f"**🔌 IP Registration**\n\n**» Your VPS IP:** `{ip}`\n\nTo whitelist an IP in the license file, add it to `keygen` on GitHub.\n\n🤖 **Armx1337**",
         buttons=[[Button.inline("⬅️ SSH Menu", b"ssh")]]
     )
 

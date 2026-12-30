@@ -34,7 +34,7 @@ check_cert() {
 }
 
 echo ""
-echo -e "${YELLOW}VPN Script Health — ${VPN_AUTHOR:-stanlley-locke}${NC}"
+echo -e "${YELLOW}VPN Script Health — ${VPN_AUTHOR:-Armx1337}${NC}"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 echo "Services:"
 for s in xray nginx haproxy ws cron fail2ban; do check_service "$s"; done

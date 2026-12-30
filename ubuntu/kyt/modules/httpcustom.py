@@ -390,14 +390,14 @@ async def httpc_export_handler(event):
                 f.write(raw)
             await bot.send_file(
                 chat, out_path,
-                caption=f"**HTTP Custom v5 — `{profile_id}`**\nUser: `{ssh_user}`\n🤖 @stanlley-locke",
+                caption=f"**HTTP Custom v5 — `{profile_id}`**\nUser: `{ssh_user}`\n🤖 Armx1337",
                 buttons=[[Button.inline("⬅️ HTTP Custom", b"httpcustom")]]
             )
             await msg.delete()
         except Exception:
             # fallback: send as text
             await msg.edit(
-                f"**HTTP Custom v5 — `{profile_id}`**\nUser: `{ssh_user}`\n```\n{raw[:3000]}\n```\n🤖 @stanlley-locke",
+                f"**HTTP Custom v5 — `{profile_id}`**\nUser: `{ssh_user}`\n```\n{raw[:3000]}\n```\n🤖 Armx1337",
                 buttons=[[Button.inline("⬅️ HTTP Custom", b"httpcustom")]]
             )
 
@@ -440,7 +440,7 @@ async def httpc_manual(event):
 • Cloudflare proxy = ON (orange cloud)
 • Remote Proxy = Cloudflare IP, not your VPS IP
 **━━━━━━━━━━━━━━━━━━━━━━━**
-🤖 **@stanlley-locke**"""
+🤖 **Armx1337**"""
     inline = [
         [Button.inline("📋 Full Payload List", b"httpc-payloads-0"),
          Button.inline("📤 Export Profile",    b"httpc-export-menu")],

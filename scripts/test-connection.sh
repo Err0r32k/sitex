@@ -8,7 +8,7 @@
 
 USER="${1:-1locke}"
 PASS="${2:-1locke}"
-DOMAIN="vps.stanlleylocke.dev"
+DOMAIN="vpn1.armx1337.site"
 IP="3.87.53.252"
 ON_SERVER=false
 [[ -f /etc/xray/domain ]] && ON_SERVER=true
@@ -163,12 +163,12 @@ import socket, ssl, base64, os
 ctx = ssl.create_default_context()
 s = ctx.wrap_socket(
     socket.create_connection(("127.0.0.1", 443), timeout=8),
-    server_hostname="vps.stanlleylocke.dev"
+    server_hostname="vpn1.armx1337.site"
 )
 key = base64.b64encode(os.urandom(16)).decode()
 req = (
     "GET / HTTP/1.1\r\n"
-    "Host: vps.stanlleylocke.dev\r\n"
+    "Host: vpn1.armx1337.site\r\n"
     "Upgrade: websocket\r\n"
     "Connection: Upgrade\r\n"
     f"Sec-WebSocket-Key: {key}\r\n"
